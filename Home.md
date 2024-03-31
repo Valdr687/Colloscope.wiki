@@ -17,8 +17,8 @@ Ce projet est né d'une volonté de ne plus être collé sur mes cours d'Espagno
 
 ### Aides à la réalisation
 
-* [Vérification partielle des saisies](./Explication.md#vérification-partielle-des-saisies)
-* [Vérification de la faisabilité de l’assignation des colles](./Explication.md#vérification-de-la-faisabilité-de-lassignation-des-colles)
+* [Vérification partielle des saisies](./Explication#vérification-partielle-des-saisies)
+* [Vérification de la faisabilité de l’assignation des colles](./Explication#vérification-de-la-faisabilité-de-lassignation-des-colles)
 
 ## Guide d'utilisation
 
