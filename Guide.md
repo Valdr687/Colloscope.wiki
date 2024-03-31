@@ -15,11 +15,11 @@
 
 1. Configuration des modèles
 
-Voir cette [page](./guide/modèles) pour les explications.
+Voir cette [page](./modèles) pour les explications.
 
 2. Saisies manuelles
 
-Voir cette [page](./guide/Saisies%20manuelles) pour les explications.
+Voir cette [page](./Saisies%20manuelles) pour les explications.
 
 ## 3. Exécution
 
