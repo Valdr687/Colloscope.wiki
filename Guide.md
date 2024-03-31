@@ -9,17 +9,17 @@
 ## 1. Installer le projet localement
 
 1) [Cloner le projet](https://docs.github.com/fr/repositories/creating-and-managing-repositories/cloning-a-repository) ou télécharger la dernière [release](https://github.com/Valdr687/Coloscope/releases/).  
-2) Installer pandas et cryptography ([Guide](../tutoriels/pandas.md))
+2) Installer pandas et cryptography ([Guide](../tutoriels/pandas))
 
 ## 2. Configuration
 
 1. Configuration des modèles
 
-Voir cette [page](./guide/modèle.md) pour les explications.
+Voir cette [page](./guide/modèles) pour les explications.
 
 2. Saisies manuelles
 
-Voir cette [page](./guide/saisies.md) pour les explications.
+Voir cette [page](./guide/Saisies%20manuelles) pour les explications.
 
 ## 3. Exécution
 
