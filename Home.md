@@ -22,7 +22,7 @@ Ce projet est né d'une volonté de ne plus être collé sur mes cours d'Espagno
 
 ## Guide d'utilisation
 
-Voir [cette page](./Guide.md).
+Voir [cette page](./Guide).
 
 ## Condition d'utilisation
 
