@@ -2,15 +2,28 @@
 
 Vous pouvez entrer le nom des matières comme vous le souhaitez, vous devez cependant vous assurer que CHACUN des éléments est configuré avec STRICTEMENT la même syntaxe. Ou bien vous gardez les valeurs prédéfinies.
 
-1. Vous trouverez les modèles dans /Data/Template
+1. Vous trouverez les modèles dans /Template
 
-* Coloscope
+* Coloscope  
+![alt text](image.png)
 
-* EmploiDuTemps
+* EmploiDuTemps  
+![alt text](image-2.png)
+  * Première ligne  
+  Jour / Heures
+  * Autres lignes  
+  Jour / Valeur de l'heure
+  * Valeur permises
+    * Jours parmi Lundi,Mardi,Mercredi,Jeudi,Vendredi
+    * Détails des heures
+      * Libre
+      * Cours
+      * Pause : Pause méridienne, trinome libre si libre l'heure d'après
+      * Rotation : moitié de la classe libre, considère l'heure comme libre
 
 * Planning  
 Tableau des rotations de TD/TP au cours de l'année:
-![alt text](../image-1.png)
+![alt text](./image-1.png)
 
   * Première ligne :
     * Semaine
@@ -26,8 +39,10 @@ Liste des élèves (ne changez pas la première ligne, sauf Libre):
   * rang : rang de l'élève dans son trinôme (a,b,c,d)  
   * Gr.TP : tier de classe auquel appartient l'élève
   * Gr.TD : moitié de classe auquel appartient l'élève
-![alt text](../tutoriels/img/groupes.png)
+  * Gr.Colle : moitié de classe pour les colles
+![alt text](./tutoriels/img/groupes.png)
 
-Maintenant que vos modèles sont configurés vous pouvez [exporter vos données vers des fichiers csv](../tutoriels/export_csv.md).
+2. Export des données
+Maintenant que vos modèles sont configurés vous pouvez [exporter vos données vers des fichiers csv](../tutoriels/export_csv).
 
 <center><a href="./Guide#3-exécution">Suivant</a></center>
