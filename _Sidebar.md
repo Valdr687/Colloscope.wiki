@@ -1,4 +1,4 @@
-# [Accueil](/Home.md)
+# [Accueil](./Home.md)
 
 ## Tutoriels
 
@@ -7,7 +7,7 @@
 1. [Ouvrir une issue](./tutoriels/issue.md)
 1. [Installer une bibliothèque](./tutoriels/pandas.md)
 
-## [Guide](/Guide.md)
+## [Guide](./Guide.md)
 
 1. [Installation](./Guide.md#1-installer-le-projet-localement)
 1. [Configuration](./Guide.md#2-configuration)
