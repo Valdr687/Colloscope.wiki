@@ -11,5 +11,5 @@
 
 1. [Installation](https://github.com/Valdr687/Coloscope/wiki/Guide#1-installer-le-projet-localement)
 1. [Configuration](https://github.com/Valdr687/Coloscope/wiki/Guide#2-configuration)
-1. [Exécution](https://github.com/Valdr687/Coloscope/wiki/Guide3-exécution)
+1. [Exécution](https://github.com/Valdr687/Coloscope/wiki/Guide#3-exécution)
 1. [Exploitation](https://github.com/Valdr687/Coloscope/wiki/Guide#4-exploitation)
