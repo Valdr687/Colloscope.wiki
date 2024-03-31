@@ -1,4 +1,4 @@
-[Retour](../Guide.md#2-configuration)
+[Retour](./Guide#2-configuration)
 
 Vous pouvez entrer le nom des matières comme vous le souhaitez, vous devez cependant vous assurer que CHACUN des éléments est configuré avec STRICTEMENT la même syntaxe. Ou bien vous gardez les valeurs prédéfinies.
 
@@ -30,4 +30,4 @@ Liste des élèves (ne changez pas la première ligne, sauf Libre):
 
 Maintenant que vos modèles sont configurés vous pouvez [exporter vos données vers des fichiers csv](../tutoriels/export_csv.md).
 
-<center><a href="../Guide.md#3-exécution">Suivant</a></center>
+<center><a href="./Guide#3-exécution">Suivant</a></center>

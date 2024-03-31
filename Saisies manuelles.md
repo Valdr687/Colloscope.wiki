@@ -1,4 +1,4 @@
-[Retour](../Guide.md#2-configuration)
+[Retour](./Guide#2-configuration)
 
 # Saisies manuelles
 
@@ -58,4 +58,4 @@ VariantFr = 10
 VariantFr = [10,5,3]
 ```
 
-<center><a href="../Guide.md#3-exécution">Suivant</a></center>
+<center><a href="./Guide#3-exécution">Suivant</a></center>
