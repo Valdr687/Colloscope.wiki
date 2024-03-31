@@ -1,4 +1,4 @@
-# [Accueil](./Home.md)
+# [Accueil](./Home)
 
 ## Tutoriels
 
