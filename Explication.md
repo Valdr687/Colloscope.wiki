@@ -1,3 +1,5 @@
+[Retour](./Home)
+
 Cette page détaille des fonctionnalités.
 
 ### Vérification partielle des saisies
