@@ -7,9 +7,9 @@
 1. [Ouvrir une issue](./tutoriels/issue.md)
 1. [Installer une bibliothèque](./tutoriels/pandas.md)
 
-## [Guide](./Guide.md)
+## [Guide](https://github.com/Valdr687/Coloscope/wiki/Guide)
 
-1. [Installation](./Guide.md#1-installer-le-projet-localement)
-1. [Configuration](./Guide.md#2-configuration)
-1. [Exécution](./Guide.md#3-exécution)
-1. [Exploitation](./Guide.md#4-exploitation)
+1. [Installation](https://github.com/Valdr687/Coloscope/wiki/Guide#1-installer-le-projet-localement)
+1. [Configuration](https://github.com/Valdr687/Coloscope/wiki/Guide#2-configuration)
+1. [Exécution](https://github.com/Valdr687/Coloscope/wiki/Guide3-exécution)
+1. [Exploitation](https://github.com/Valdr687/Coloscope/wiki/Guide#4-exploitation)
