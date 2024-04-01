@@ -9,6 +9,6 @@
 ## [Guide](2.-Guide)
 
 1. [Installation](2.-Guide#1-installer-le-projet-localement)
-1. [Configuration](2.-Guide2-configuration)
+1. [Configuration](2.-Guide#2-configuration)
 1. [Exécution](2.-Guide#3-exécution)
 1. [Exploitation](2.-Guide#4-exploitation)
