@@ -4,7 +4,7 @@
 
 1. [Installer le projet](2.1%20Installer)
 1. [Exporter au format .csv](2.2.3%20Exporter)
-1. [Installer une bibliothèque](2.1.2%20Python.md)
+1. [Installer une bibliothèque](2.1.2%20Python)
 
 ## [Guide](2.-Guide)
 
