@@ -2,14 +2,13 @@
 
 ## Tutoriels
 
-1. [Installer le projet](./tutoriels/install)
-1. [Exporter au format .csv](./tutoriels/export_csv)
-1. [Ouvrir une issue](./tutoriels/issue)
-1. [Installer une bibliothèque](./tutoriels/pandas)
+1. [Installer le projet](2.1%20Installer)
+1. [Exporter au format .csv](2.2.3%20Exporter)
+1. [Installer une bibliothèque](2.1.2%20Python.md)
 
-## [Guide](./Guide)
+## [Guide](2.-Guide)
 
-1. [Installation](./Guide#1-installer-le-projet-localement)
-1. [Configuration](./Guide#2-configuration)
-1. [Exécution](./Guide#3-exécution)
-1. [Exploitation](./Guide#4-exploitation)
+1. [Installation](2.-Guide#1-installer-le-projet-localement)
+1. [Configuration](2.-Guide2-configuration)
+1. [Exécution](2.-Guide#3-exécution)
+1. [Exploitation](2.-Guide#4-exploitation)
